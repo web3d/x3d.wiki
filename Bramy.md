@@ -1,4 +1,4 @@
-![X3D logo](../Images/x3d.png)
+### 1. ![X3D logo](../Images/x3d.png)
 
 Extensible 3D (X3D)\
  Part 2: Scene access interface (SAI)
